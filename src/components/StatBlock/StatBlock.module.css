@@ -1,0 +1,32 @@
+.stat {
+  padding-top: var(--space-5);
+  border-top: 2px solid var(--border-strong, var(--border-default));
+}
+
+.figure {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.label {
+  margin-top: var(--space-2);
+  font-size: var(--text-size-body);
+  color: var(--text-muted);
+}
+
+.inverse {
+  border-top-color: var(--text-inverse);
+}
+
+.inverse .figure {
+  color: var(--text-inverse);
+}
+
+.inverse .label {
+  color: var(--text-inverse);
+  opacity: 0.8;
+}

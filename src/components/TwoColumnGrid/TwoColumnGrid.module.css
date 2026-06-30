@@ -1,0 +1,19 @@
+.grid {
+  display: grid;
+  gap: var(--space-8);
+  grid-template-columns: 1fr 1fr;
+}
+
+.grid[data-ratio='2:1'] {
+  grid-template-columns: 2fr 1fr;
+}
+
+.grid[data-ratio='1:2'] {
+  grid-template-columns: 1fr 2fr;
+}
+
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

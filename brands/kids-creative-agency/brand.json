@@ -1,0 +1,21 @@
+{
+  "id": "kids-creative-agency",
+  "name": "Kids Creative Agency",
+  "description": "Berlin design studio — we build brands that last.",
+  "aesthetic": "Editorial studio — Clearface display, Apercu body, left-aligned content, sand surfaces.",
+  "logo": "/brands/kids-creative-agency/assets/logo.svg",
+  "logoInverse": "/brands/kids-creative-agency/assets/logo-white.svg",
+  "tagline": "We build brands that last.",
+  "fonts": {
+    "display": "Clearface",
+    "body": "Apercu Pro"
+  },
+  "colors": {
+    "blue": "#0700B1",
+    "yellow": "#FFE100",
+    "orange": "#F45B39",
+    "pink": "#F2C3D4",
+    "sand": "#F0F0E9",
+    "darkGrey": "#232323"
+  }
+}

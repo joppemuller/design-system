@@ -1,0 +1,51 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.specimen {
+  padding: var(--space-6);
+  background: var(--surface-muted);
+  border-radius: var(--radius-lg);
+}
+
+.role {
+  font-size: var(--text-size-eyebrow);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  color: var(--text-muted);
+}
+
+.displaySample {
+  font-size: var(--text-size-display-lg);
+  line-height: var(--line-height-tight);
+  margin: var(--space-3) 0;
+  color: var(--text-primary);
+}
+
+.bodySample {
+  font-size: var(--text-size-h3);
+  line-height: var(--line-height-relaxed);
+  margin: var(--space-3) 0;
+  color: var(--text-primary);
+}
+
+.monoSample {
+  font-size: var(--text-size-body);
+  margin: var(--space-3) 0;
+  color: var(--text-primary);
+}
+
+.fontVar {
+  font-family: var(--font-mono);
+  font-size: var(--text-size-eyebrow);
+  color: var(--text-muted);
+}
+
+.scale {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}

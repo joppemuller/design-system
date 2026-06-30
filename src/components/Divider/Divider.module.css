@@ -1,0 +1,25 @@
+.divider {
+  border: none;
+  border-top: 1px solid var(--border-default);
+  margin: var(--space-8) 0;
+}
+
+.labeled {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin: var(--space-8) 0;
+}
+
+.line {
+  flex: 1;
+  height: 1px;
+  background: var(--border-default);
+}
+
+.label {
+  font-size: var(--text-size-small);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
+}

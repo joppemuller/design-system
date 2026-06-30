@@ -1,0 +1,16 @@
+{
+  "id": "aurora",
+  "name": "Aurora",
+  "description": "Editorial warmth with rose accents and stone neutrals — distinctive without excess.",
+  "aesthetic": "Editorial magazine — sharp serif display, warm stone palette, minimal radius.",
+  "fonts": {
+    "display": "Instrument Serif",
+    "body": "Outfit",
+    "mono": "JetBrains Mono"
+  },
+  "colors": {
+    "primary": "#e11d48",
+    "secondary": "#7c2d12",
+    "accent": "#fbbf24"
+  }
+}

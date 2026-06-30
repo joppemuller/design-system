@@ -1,0 +1,107 @@
+.typography {
+  margin: 0;
+}
+
+.eyebrow {
+  font-family: var(--font-body);
+  font-size: var(--text-size-eyebrow);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  color: var(--color-brand-primary);
+}
+
+.display-xl {
+  font-family: var(--font-display);
+  font-size: var(--text-size-display-xl);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  color: var(--text-primary);
+}
+
+.display-lg {
+  font-family: var(--font-display);
+  font-size: var(--text-size-display-lg);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-tight);
+  color: var(--text-primary);
+}
+
+.display-md {
+  font-family: var(--font-display);
+  font-size: var(--text-size-display-md);
+  font-weight: 600;
+  line-height: var(--line-height-snug);
+  color: var(--text-primary);
+}
+
+.h1 {
+  font-family: var(--font-display);
+  font-size: var(--text-size-h1);
+  font-weight: 700;
+  line-height: var(--line-height-snug);
+  color: var(--text-primary);
+}
+
+.h2 {
+  font-family: var(--font-display);
+  font-size: var(--text-size-h2);
+  font-weight: 600;
+  line-height: var(--line-height-snug);
+  color: var(--text-primary);
+}
+
+.h3 {
+  font-family: var(--font-body);
+  font-size: var(--text-size-h3);
+  font-weight: 600;
+  line-height: var(--line-height-snug);
+  color: var(--text-primary);
+}
+
+.h4 {
+  font-family: var(--font-body);
+  font-size: var(--text-size-h4);
+  font-weight: 600;
+  line-height: var(--line-height-normal);
+  color: var(--text-primary);
+}
+
+.body {
+  font-family: var(--font-body);
+  font-size: var(--text-size-body);
+  line-height: 1.25;
+  color: var(--text-secondary);
+}
+
+.small {
+  font-family: var(--font-body);
+  font-size: var(--text-size-small);
+  line-height: 1.25;
+  color: var(--text-muted);
+}
+
+.blockquote {
+  font-family: var(--font-display);
+  font-size: var(--text-size-h3);
+  font-style: italic;
+  line-height: 1.25;
+  color: var(--text-secondary);
+  border-left: 3px solid var(--color-brand-primary);
+  padding-left: var(--space-4);
+}
+
+.link {
+  font-family: var(--font-body);
+  font-size: var(--text-size-body);
+  color: var(--text-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  cursor: pointer;
+}
+
+.link:hover {
+  color: var(--text-link-hover);
+}

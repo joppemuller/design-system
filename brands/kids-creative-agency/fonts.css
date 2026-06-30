@@ -1,0 +1,39 @@
+@font-face {
+  font-family: 'Apercu Pro';
+  src: url('/brands/kids-creative-agency/fonts/Apercu-Light-Pro.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Apercu Pro';
+  src: url('/brands/kids-creative-agency/fonts/Apercu-Regular-Pro.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Apercu Pro';
+  src: url('/brands/kids-creative-agency/fonts/Apercu-Bold-Pro.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Clearface';
+  src: url('/brands/kids-creative-agency/fonts/ClearfaceITCPro-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Clearface';
+  src: url('/brands/kids-creative-agency/fonts/ClearfaceITCPro-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

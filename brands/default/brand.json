@@ -1,0 +1,16 @@
+{
+  "id": "default",
+  "name": "Default",
+  "description": "Clean, neutral starter theme with slate neutrals and a confident blue accent.",
+  "aesthetic": "Refined minimal — precise spacing, readable type pairing, easy to customize.",
+  "fonts": {
+    "display": "Fraunces",
+    "body": "DM Sans",
+    "mono": "JetBrains Mono"
+  },
+  "colors": {
+    "primary": "#2563eb",
+    "secondary": "#6366f1",
+    "accent": "#0ea5e9"
+  }
+}

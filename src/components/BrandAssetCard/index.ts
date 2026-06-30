@@ -1,0 +1,1 @@
+export { BrandAssetCard } from './BrandAssetCard'

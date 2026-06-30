@@ -1,0 +1,55 @@
+.container {
+  position: fixed;
+  bottom: var(--space-6);
+  right: var(--space-6);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.toast {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  min-width: 18rem;
+  background: var(--surface-elevated);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  border-left: 4px solid;
+  font-size: var(--text-size-small);
+  color: var(--text-primary);
+  animation: slideIn var(--duration-normal) var(--ease-spring);
+}
+
+.info { border-left-color: var(--color-semantic-info); }
+.success { border-left-color: var(--color-semantic-success); }
+.warning { border-left-color: var(--color-semantic-warning); }
+.error { border-left-color: var(--color-semantic-error); }
+
+.closeBtn {
+  margin-left: auto;
+  display: flex;
+  padding: var(--space-1);
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+}
+
+.closeBtn:hover {
+  color: var(--text-primary);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
