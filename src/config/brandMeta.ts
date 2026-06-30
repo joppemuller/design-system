@@ -102,6 +102,112 @@ export const kidsCreativeAgencyMeta = {
     footerEmail: 'hello@thekids.eu',
     footerCopyright: '© 2026 Kids — Berlin · Zurich · Melbourne',
   },
+  presentation: {
+    deckTitle: 'Brand Strategy Pitch',
+    clientName: 'Acme Co.',
+    date: 'June 2026',
+    agenda: [
+      { number: '01', title: 'About Kids', description: 'Who we are and what we stand for' },
+      { number: '02', title: 'The challenge', description: 'Where your brand is today' },
+      { number: '03', title: 'Our approach', description: 'How we work with you' },
+      { number: '04', title: 'Services', description: 'What we deliver end to end' },
+      { number: '05', title: 'Case study', description: 'Proof in practice' },
+      { number: '06', title: 'Team & results', description: 'The people and the numbers' },
+    ],
+    about: {
+      eyebrow: 'About us',
+      title: 'We make brands unique.',
+      lead: 'Kids is a Berlin design studio with teams in Zurich and Melbourne. We build distinctive identities that work across every touchpoint.',
+      body: 'Bold design, versatile teams. We combine strategy, craft and implementation so your brand feels coherent from pitch deck to product launch.',
+    },
+    challenge: {
+      eyebrow: 'The challenge',
+      title: 'Your brand needs to stand out — and scale.',
+      points: [
+        'Existing identity feels generic and fails to differentiate in a crowded market',
+        'Visual language is inconsistent across digital, print and social channels',
+        'Internal teams lack a clear system to execute brand decisions quickly',
+        'Growth ambitions require a brand that travels across new markets',
+      ],
+    },
+    approach: {
+      eyebrow: 'Our approach',
+      title: 'Strategy first. Design that delivers.',
+      steps: [
+        {
+          number: '01',
+          title: 'Discover',
+          description: 'Workshops, audits and stakeholder interviews to uncover what makes you different.',
+        },
+        {
+          number: '02',
+          title: 'Define',
+          description: 'Positioning, naming and a visual direction grounded in real audience insight.',
+        },
+        {
+          number: '03',
+          title: 'Design & deploy',
+          description: 'Identity system, guidelines and assets your team can use from day one.',
+        },
+      ],
+    },
+    services: [
+      {
+        number: '01',
+        title: 'Branding & Corporate Design',
+        description: 'Strategy, positioning, logo, design system and brand guidelines.',
+      },
+      {
+        number: '02',
+        title: 'Websites & Apps',
+        description: 'Digital experiences that look sharp and work flawlessly.',
+      },
+      {
+        number: '03',
+        title: 'Content & Marketing',
+        description: 'Stories and campaigns that connect with the right people.',
+      },
+    ],
+    caseStudy: {
+      eyebrow: 'Case study',
+      title: 'Repositioning a category leader',
+      client: 'Nordic Home',
+      category: 'Branding · Digital',
+      challenge: 'A heritage brand losing relevance with a younger audience.',
+      result: 'Full rebrand and digital rollout — 40% increase in engagement within six months.',
+      metrics: [
+        { figure: '40%', label: 'Engagement lift' },
+        { figure: '12', label: 'Markets launched' },
+        { figure: '6 mo', label: 'Time to rollout' },
+      ],
+    },
+    team: {
+      eyebrow: 'Your team',
+      title: 'Senior talent, direct access.',
+      members: [
+        { name: 'Creative Director', role: 'Brand & visual direction' },
+        { name: 'Brand Strategist', role: 'Positioning & messaging' },
+        { name: 'Design Lead', role: 'Identity & systems' },
+        { name: 'Digital Director', role: 'Web & product' },
+      ],
+    },
+    results: {
+      eyebrow: 'By the numbers',
+      title: 'Proven at scale.',
+      stats: [
+        { figure: '250+', label: 'Brands built' },
+        { figure: '15', label: 'Years experience' },
+        { figure: '3', label: 'Global studios' },
+        { figure: '98%', label: 'Client retention' },
+      ],
+    },
+    closing: {
+      title: 'Thank you.',
+      subtitle: "Let's build something that lasts.",
+      email: 'hello@thekids.eu',
+      website: 'thekids.eu',
+    },
+  },
 } as const
 
 export interface BrandWebsiteCopy {
@@ -137,6 +243,41 @@ export interface BrandWebsiteCopy {
   footerCopyright: string
 }
 
+export interface BrandPresentationCopy {
+  deckTitle: string
+  clientName: string
+  date: string
+  agenda: { number: string; title: string; description: string }[]
+  about: { eyebrow: string; title: string; lead: string; body: string }
+  challenge: { eyebrow: string; title: string; points: string[] }
+  approach: {
+    eyebrow: string
+    title: string
+    steps: { number: string; title: string; description: string }[]
+  }
+  services: { number: string; title: string; description: string }[]
+  caseStudy: {
+    eyebrow: string
+    title: string
+    client: string
+    category: string
+    challenge: string
+    result: string
+    metrics: { figure: string; label: string }[]
+  }
+  team: {
+    eyebrow: string
+    title: string
+    members: { name: string; role: string }[]
+  }
+  results: {
+    eyebrow: string
+    title: string
+    stats: { figure: string; label: string }[]
+  }
+  closing: { title: string; subtitle: string; email: string; website: string }
+}
+
 export interface BrandMeta {
   id: string
   name: string
@@ -145,6 +286,7 @@ export interface BrandMeta {
   logoInverse?: string
   tagline?: string
   website?: BrandWebsiteCopy
+  presentation?: BrandPresentationCopy
 }
 
 const brandMetaMap: Record<string, BrandMeta> = {

@@ -28,7 +28,8 @@ export const brandAssets: BrandAsset[] = [
     type: 'presentation',
     label: 'Presentation',
     description: 'Pitch deck slides at 1920×1080 built from brand tokens.',
-    status: 'coming-soon',
+    route: '/templates/kids-creative-agency/presentation',
+    status: 'available',
   },
   {
     id: 'kids-images',
